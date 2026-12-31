@@ -1,0 +1,5 @@
+name: "ui_motion_recreation"
+title: "Recreate UI motion videos"
+description: "Recreate a reference UI video (camera zooms, cursor, typing, popovers, chat bubbles) as a full code render in another app's interface, frame-matched to the reference without text jitter."
+category: "Creation"
+include_in_prompt: true
